@@ -1,3 +1,7 @@
+ARCHIVED PROJECT
+
+This project is no longer actively maintained.  
+
 # Ansible AWX demo
 
 This example installs Ansible's [AWX Project](https://github.com/ansible/awx) (the upstream open source project behind [Ansible Tower](https://www.ansible.com/tower) on [Debian](http://www.debian.org) virtualmachine running in [VirtualBox](https://www.virtualbox.org/wiki/Downloads), so you can test and run AWX... to test and run more Ansible playbooks!
@@ -26,7 +30,7 @@ To use the vagrant file, you will need to have done the following:
 | VM name | Description        | IP address   | Username | Password | Note                             |
 | ------- | ------------------ | ------------ | -------- | -------- | -------------------------------- |
 | awx     | Ansible AWX server | 192.168.6.65 | vagrant  | vagrant  | Logs in automatically as vagrant |
-| minion1 | Ansible target     | 192.168.6.66 | vagrant  | vagrant  | 
+| minion1 | Ansible target     | 192.168.6.66 | vagrant  | vagrant  |
 | minion2 | Ansible target     | 192.168.6.67 | vagrant  | vagrant  |
 | tool    | Tool server        | 192.168.6.68 | vagrant  | vagrant  |
 
